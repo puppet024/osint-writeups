@@ -1,0 +1,47 @@
+﻿https://bsky.app/profile/tlmn.eurosky.social/post/3lmfuyuz5yk2i 
+
+
+This image was taken from quiztime on Bluesky - an account for OSINT challenges. It depicts an in-cabin shot from a train passing through Linz Rhein station in Rhineland Palatinite, Germany. Sources have been archived using wayback machine where possible. Images are omitted from this write up for copyright purposes.
+
+
+The image depicts a shot from the inside of what appears to be a train cabin or other vehicle on a railway. There is a four track intersection, with hills and distant one story buildings surrounding the area.
+
+
+Visible in the centre of the photo are two opposing signals with numbers and letters on a sign below them  - 11ZU2 and 11ZU3. I made several searches on Google for “11ZU2” and “11ZU3” and found a page on Stellwerk - a German railway data website - where I was able to verify the existence of the 11ZU2 and 11ZU3 markings at Linz rhein station station by matching several user uploaded photos of the station on the Stellwerk site.
+
+
+https://web.archive.org/web/20261216025232/https://stellwerke.info/stw/stw.php?id=8820 
+
+
+In the third image on the right of the screen, ZU2 and ZU3 markings are present on the signal posts, and the four track intersection matches that seen in the original photo. 
+
+
+There are several user uploaded images on the Google maps page for the Linz Rhein station showing the same two signal posts, as well as other matching geographical features such as a cliff formation the north side of the station, and a distinctive clearing in a canopy on an elevation further along the track. 
+
+
+https://maps.app.goo.gl/VtoPjRoGW7xwmM8D8
+
+
+I also used Google maps satellite images of this station to match several features, including the four track point, sheer cliff on the northeast side of the station, the aforementioned elevation and distinctive clearing to the far south, an outcrop of single story buildings to the northeast, and vegetation lining either side of the southern end of the platform
+
+
+From satellite imagery, the exact bearing of the camera can most likely be placed roughly at the first two story building north from the railway, based on the visibility of the terrain.
+Several major features at the station are not visible in the photo, such as the outcrop of buildings at the station entrance, as well as the white one story building north from the railway, also providing inference for the approximate bearing of the photo
+
+
+https://maps.app.goo.gl/S7f2osudv9zDN7EX9
+
+
+To determine the date and time the photo was taken, I first consulted the original Bluesky post, which showed a date and time of April 9th, 2025, 21:59. In the photo, it appears highly likely that the sun is placed somewhere to the northwest to west of the train cabin. Additionally, the shadows from the signals are pointing east, which indicates that the photo was taken at some time in the evening on that day. I placed the coordinates of the approximate bearing of the photo and the date of the bluesky post into SunCalc, an application used to determine the path of sunrise and sunset on any given day. Matching the position of the sun in the photo to the times that the sun was northwest on that day, I could establish that the photo was most likely taken on April 9th between the window of 17:00 and 20:30 on that day.
+
+
+https://www.suncalc.org/#/50.5738,7.2704,19/2025.04.09/22:01/87.1/1 
+
+
+From google maps, there appears to be two different stations at Bahnhof Linz. The station on the eastern side of the track - Eifelbahn Veckers - appears to be operating a line primarily for tourism. It links to a website called zugtouren which appears to be the tour company for the Rhein region that operates this particular line.I used the wayback machine to place the timetable page on zugtouren for September 19th, 2025. The timetable states that the line operated an additional hourly service on Wednesdays to 6pm as well as weekends and public holidays from May 2025 to December 2025. Since the April date on the photo doesn’t align with this timeframe, the photo is highly likely to have been taken from the two Deutsche Bahn lines - RE8 and RB24 - operating from the station on the western side of the platform, about 50 metres north of Eifelbahn Veckers. While a timetable for the DB lines in 2026 can be found on the VRS website and list Linz station, a wayback machine archive for the same timetable in 2025 was not available, thus I was unable to establish the exact hour and travel of direction depicted in the photo.
+
+
+https://web.archive.org/web/20250812110959/https://www.zugtouren.de/ 
+
+
+https://web.archive.org/web/20261216030153/https://www.vrs.de/lis/linie/de:nrw:re8:
